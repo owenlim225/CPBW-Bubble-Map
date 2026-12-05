@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "network": "mainnet",
   "registryId": "0x297cb610c0c47edc1e12008812f28cd8a1f35f95bb406d45f4b76fa9fda2e04c",
-  "generatedAt": "2026-12-04T17:58:13.258Z",
-  "lastSyncedAt": "2026-12-04T17:58:13.258Z",
+  "generatedAt": "2026-12-05T00:33:37.724Z",
+  "lastSyncedAt": "2026-12-05T00:33:37.724Z",
   "firstRequiredCheckpoint": 313656344,
   "firstRequiredCheckpointVerified": true,
   "originTransactionSeen": true,
-  "lastContiguousCheckpoint": 352359135,
-  "lastScannedCheckpoint": 352359135,
+  "lastContiguousCheckpoint": 352459065,
+  "lastScannedCheckpoint": 352459065,
   "completeHistory": true,
   "coverageGaps": [],
   "scannedRanges": [
     [
       313656344,
-      352359135
+      352459065
     ]
   ],
   "unclassifiedCount": 0,
